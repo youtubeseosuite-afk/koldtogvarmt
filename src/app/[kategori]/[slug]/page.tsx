@@ -2,21 +2,26 @@
 // NY FIL (kopieret fra FiskoMan og forenklet). Én artikel: brødkrummer, forsidebillede, indholdsfortegnelse, teksten med levende priser,
 // pillar-guidens liste over alle artikler i kategorien og "Læs også".
 // Opmærkning til Google: Article, BreadcrumbList og FAQPage (fra "Ofte stillede spørgsmål").
-// Admins kan se kladder og planlagte artikler med en markering øverst. Alle andre ser kun udgivne.
+// Artiklerne ligger som markdown-filer (content/artikler). Siderne bygges på forhånd og opdateres hver time (priser og planlagte artikler).
 
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Clock, CalendarDays, ListOrdered } from "lucide-react";
-import { articleCategory, articleImageUrl, articlePath, categoryPath, faqFromMarkdown, tableOfContents } from "@/lib/article-options";
-import { getArticle, isLive, listArticles, pricesFor, relatedArticles } from "@/lib/articles";
+import { articleCategory, articlePath, categoryPath, faqFromMarkdown, tableOfContents } from "@/lib/article-options";
+import { allArticleParams, getArticle, listArticles, pricesFor, relatedArticles } from "@/lib/articles";
 import { fillPrices } from "@/lib/affiliate-prices";
 import ArticleBody from "@/components/article-body";
 import ArticleCard from "@/components/article-card";
 import Breadcrumbs, { JsonLd } from "@/components/breadcrumbs";
-import ViewCounter from "@/components/view-counter";
 
 type Params = { kategori: string; slug: string };
+
+// Bygges på forhånd og opdateres hver time, så priserne er friske, og planlagte artikler dukker op til tiden
+export const revalidate = 3600;
+export function generateStaticParams() {
+  return allArticleParams();
+}
 
 const SITE = "https://koldtogvarmt.dk";
 
@@ -32,13 +37,12 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   // Titler og beskrivelser må love et prisspænd, men aldrig indeholde priskoder
   const title = fillPrices(a.seo_title || a.title);
   const description = fillPrices(a.seo_description || a.teaser || "") || undefined;
-  const image = a.cover_path ? articleImageUrl(a.cover_path) : undefined;
+  const image = a.cover ?? undefined;
   return {
     // absolute: SEO-titlen er skrevet til Google og skal ikke have " · Koldt og Varmt" bagpå, hvis den allerede er lang
     title: title.length > 45 ? { absolute: title } : title,
     description,
     alternates: { canonical: articlePath(a) },
-    robots: isLive(a) ? undefined : { index: false, follow: false },
     openGraph: {
       title,
       description,
@@ -62,7 +66,6 @@ export default async function ArticlePage({ params }: { params: Promise<Params> 
   const a = await getArticle(category.key, slug);
   if (!a) notFound();
 
-  const live = isLive(a);
   const [related, clusterAll, prices] = await Promise.all([
     relatedArticles(a),
     // Pillar-guiden linker til alle udgivne artikler i kategorien, så nye artikler får et link ind med det samme
@@ -75,23 +78,12 @@ export default async function ArticlePage({ params }: { params: Promise<Params> 
   const teaser = a.teaser ? fillPrices(a.teaser, prices) : null;
   const toc = tableOfContents(body);
   const faq = faqFromMarkdown(body);
-  const cover = a.cover_path ? articleImageUrl(a.cover_path) : null;
+  const cover = a.cover;
   const updatedLater = a.published_at && new Date(a.updated_at).getTime() - new Date(a.published_at).getTime() > 24 * 3600 * 1000;
   const others = clusterAll.filter((x) => x.id !== a.id).sort((p, q) => p.title.localeCompare(q.title, "da"));
 
   return (
     <div className="mx-auto max-w-3xl px-4 py-6 sm:py-8">
-      {live && <ViewCounter articleId={a.id} />}
-
-      {!live && (
-        <p className="mb-4 rounded-xl bg-ember-400 px-4 py-2 text-sm font-semibold text-night-950">
-          {a.status === "draft" ? "Kladde" : `Planlagt til ${dkDate(a.published_at)}`}: kun admins kan se artiklen.{" "}
-          <Link href={`/admin/artikler/${a.id}`} className="underline">
-            Redigér
-          </Link>
-        </p>
-      )}
-
       <Breadcrumbs
         items={[
           { label: category.label, href: categoryPath(category.key) },
@@ -184,8 +176,7 @@ export default async function ArticlePage({ params }: { params: Promise<Params> 
         </Link>
       </p>
 
-      {live && (
-        <JsonLd
+      <JsonLd
           data={{
             "@context": "https://schema.org",
             "@type": "Article",
@@ -202,8 +193,7 @@ export default async function ArticlePage({ params }: { params: Promise<Params> 
             publisher: { "@type": "Organization", name: "Koldt og Varmt", url: SITE },
           }}
         />
-      )}
-      {live && faq.length > 0 && (
+      {faq.length > 0 && (
         <JsonLd
           data={{
             "@context": "https://schema.org",

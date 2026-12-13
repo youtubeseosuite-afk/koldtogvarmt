@@ -11,6 +11,11 @@ import Breadcrumbs, { JsonLd } from "@/components/breadcrumbs";
 
 type Params = { kategori: string };
 
+export const revalidate = 3600;
+export function generateStaticParams() {
+  return ARTICLE_CATEGORIES.map((c) => ({ kategori: c.key }));
+}
+
 export async function generateMetadata({ params }: { params: Promise<Params> }): Promise<Metadata> {
   const { kategori } = await params;
   const c = articleCategory(kategori);
