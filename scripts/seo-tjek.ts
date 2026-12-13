@@ -72,7 +72,14 @@ for (const { file, data, content } of parsed) {
     });
   }
   rules.push({
-    ok: !/\b\d{1,3}(\.\d{3})*(,\d{2})? kr\.?(?![^{]*\}\})/.test(content.replace(/\{\{pris:[^}]*\}\}/g, "")) || data.allow_fixed_prices === true,
+    ok:
+      !/\b\d{1,3}(\.\d{3})*(,\d{2})? kr\.?/.test(
+        content
+          .replace(/\{\{pris:[^}]*\}\}/g, "")
+          // Prisspænd og -løfter er fast tekst og er tilladt: "fra 499 til 5.499 kr.", "under 3.000 kr."
+          .replace(/\bfra [\d.]+ til [\d.]+ kr\.?/gi, "")
+          .replace(/\b(under|op til|over) [\d.]+ kr\.?/gi, "")
+      ) || data.allow_fixed_prices === true,
     text: "Ingen faste produktpriser i brødteksten (brug {{pris:...}}). Prisspænd i titel/intro er ok.",
   });
   for (const m of content.matchAll(/!\[[^\]]*\]\((\/[^)\s]+)\)/g)) {
