@@ -9,7 +9,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Clock, CalendarDays, ListOrdered } from "lucide-react";
 import { articleCategory, articlePath, categoryPath, faqFromMarkdown, tableOfContents } from "@/lib/article-options";
-import { allArticleParams, getArticle, listArticles, pricesFor, relatedArticles } from "@/lib/articles";
+import { allArticleParams, allText, getArticle, listArticles, pricesFor, relatedArticles } from "@/lib/articles";
 import { fillPrices } from "@/lib/affiliate-prices";
 import ArticleBody from "@/components/article-body";
 import ArticleCard from "@/components/article-card";
@@ -34,9 +34,10 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   const { kategori, slug } = await params;
   const a = await getArticle(kategori, slug);
   if (!a) return { title: "Artiklen findes ikke", robots: { index: false } };
-  // Titler og beskrivelser må love et prisspænd, men aldrig indeholde priskoder
-  const title = fillPrices(a.seo_title || a.title);
-  const description = fillPrices(a.seo_description || a.teaser || "") || undefined;
+  // Titler og beskrivelser må love et prisspænd, men aldrig indeholde rå priskoder
+  const prices = await pricesFor(allText(a));
+  const title = fillPrices(a.seo_title || a.title, prices);
+  const description = fillPrices(a.seo_description || a.teaser || "", prices) || undefined;
   const image = a.cover ?? undefined;
   return {
     // absolute: SEO-titlen er skrevet til Google og skal ikke have " · Koldt og Varmt" bagpå, hvis den allerede er lang
@@ -70,7 +71,7 @@ export default async function ArticlePage({ params }: { params: Promise<Params> 
     relatedArticles(a),
     // Pillar-guiden linker til alle udgivne artikler i kategorien, så nye artikler får et link ind med det samme
     a.is_pillar ? listArticles({ category: category.key, limit: 200 }) : Promise.resolve([]),
-    pricesFor(a.body),
+    pricesFor(allText(a)),
   ]);
   // Teksten med priserne sat ind bruges alle steder, så koder aldrig vises i indholdsfortegnelse, FAQ-data eller brødtekst
   const body = fillPrices(a.body, prices);

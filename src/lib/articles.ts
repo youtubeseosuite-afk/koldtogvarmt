@@ -104,6 +104,14 @@ export function allArticleParams() {
     .map((a) => ({ kategori: a.category, slug: a.slug }));
 }
 
+// Alle artikler med priskoder, også planlagte (til pris-cron'en, så priserne er klar, når artiklen udgives)
+export function articlesWithPrices() {
+  return allArticles()
+    .filter((a) => !a.draft)
+    .map((a) => ({ category: a.category, slug: a.slug, text: allText(a) }))
+    .filter((a) => a.text.includes("{{pris:"));
+}
+
 // "Læs også": samme kategori først, derefter fælles tags. Pillar-guider vises ikke her.
 export async function relatedArticles(a: Article, limit = 3) {
   const score = (x: Article) => x.tags.filter((t) => a.tags.includes(t)).length + (x.category === a.category ? 2 : 0);
@@ -113,6 +121,11 @@ export async function relatedArticles(a: Article, limit = 3) {
     .sort((p, q) => q.s - p.s)
     .slice(0, limit)
     .map(({ x }) => toCard(x));
+}
+
+// Al tekst i en artikel, der kan indeholde priskoder (titel, teaser, SEO-felter og brødtekst)
+export function allText(a: Pick<Article, "title" | "teaser" | "seo_title" | "seo_description" | "body">) {
+  return [a.title, a.teaser ?? "", a.seo_title ?? "", a.seo_description ?? "", a.body].join("\n");
 }
 
 // Aktuelle priser for de produkter, artiklen bruger ({{pris:...}} i teksten). Fejler hentningen, bruges reserveprisen.
