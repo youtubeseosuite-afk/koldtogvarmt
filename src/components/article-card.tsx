@@ -3,7 +3,7 @@
 
 import Link from "next/link";
 import { Clock, BookOpen } from "lucide-react";
-import { articleCategory, articleImageUrl, articlePath } from "@/lib/article-options";
+import { articleCategory, articlePath } from "@/lib/article-options";
 import type { ArticleCard as Card } from "@/lib/articles";
 
 export default function ArticleCard({ a, showCategory = true, large = false }: { a: Card; showCategory?: boolean; large?: boolean }) {
@@ -15,10 +15,10 @@ export default function ArticleCard({ a, showCategory = true, large = false }: {
       }`}
     >
       <div className={`relative shrink-0 overflow-hidden bg-night-900 ${large ? "aspect-[16/9] sm:aspect-auto sm:w-1/2" : "aspect-[16/9]"}`}>
-        {a.cover_path ? (
+        {a.cover ? (
           // eslint-disable-next-line @next/next/no-img-element
           <img
-            src={articleImageUrl(a.cover_path)}
+            src={a.cover}
             alt={a.cover_alt ?? ""}
             loading="lazy"
             className="h-full w-full object-cover transition duration-300 group-hover:scale-[1.03]"

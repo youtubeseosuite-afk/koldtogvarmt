@@ -30,10 +30,6 @@ export function articleCategory(key: string | null | undefined) {
   return ARTICLE_CATEGORIES.find((c) => c.key === key) ?? null;
 }
 
-export function articleImageUrl(path: string) {
-  return `${process.env.NEXT_PUBLIC_SUPABASE_URL}/storage/v1/object/public/article-images/${path}`;
-}
-
 export function categoryPath(category: string) {
   return `/${category}`;
 }

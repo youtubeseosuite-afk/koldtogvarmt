@@ -1,18 +1,23 @@
 // src/lib/articles.ts
-// NY FIL (kopieret fra FiskoMan og forenklet). Henter udgivne artikler, én artikel, relaterede artikler og priser.
-// Row Level Security viser kun udgivne artikler til almindelige besøgende. Admins kan også se kladder (til forhåndsvisning).
+// OPDATERET (artiklerne ligger nu som markdown-filer i repoet i stedet for i databasen). Ingen admin og intet login.
+// Én fil pr. artikel: content/artikler/<kategori>/<slug>.md, med oplysningerne øverst (se content/README.md).
+// En artikel vises, når published_at er passeret og draft ikke er true. Planlagte artikler kommer altså frem af sig selv.
 
+import fs from "node:fs";
+import path from "node:path";
 import { cache } from "react";
-import { createClient } from "@/lib/supabase/server";
+import matter from "gray-matter";
+import { articleCategory } from "@/lib/article-options";
 import { priceHandles, type PriceRow } from "@/lib/affiliate-prices";
+import { publicSupabase } from "@/lib/supabase/public";
 
 export type ArticleCard = {
-  id: string;
+  id: string; // = "<kategori>/<slug>"
   slug: string;
   category: string;
   title: string;
   teaser: string | null;
-  cover_path: string | null;
+  cover: string | null; // fx /billeder/bedste-isbad.webp
   cover_alt: string | null;
   is_pillar: boolean;
   reading_minutes: number;
@@ -23,79 +28,98 @@ export type ArticleCard = {
 export type Article = ArticleCard & {
   body: string;
   tags: string[];
-  status: "draft" | "published";
+  draft: boolean;
+  focus_keyword: string | null;
   seo_title: string | null;
   seo_description: string | null;
-  views: number;
 };
 
-const CARD = "id, slug, category, title, teaser, cover_path, cover_alt, is_pillar, reading_minutes, published_at, updated_at";
+const DIR = path.join(process.cwd(), "content", "artikler");
 
-// Udgivet og ikke planlagt til senere
-export function isLive(a: { status?: string; published_at: string | null }) {
-  return (a.status ?? "published") === "published" && !!a.published_at && new Date(a.published_at).getTime() <= Date.now();
-}
+const str = (v: unknown) => (typeof v === "string" && v.trim() ? v.trim() : null);
+const iso = (v: unknown) => (v instanceof Date ? v.toISOString() : str(v) ? new Date(String(v)).toISOString() : null);
 
-export async function listArticles({ category, limit = 50 }: { category?: string; limit?: number } = {}) {
-  const supabase = await createClient();
-  let q = supabase
-    .from("articles")
-    .select(CARD)
-    .eq("status", "published")
-    .lte("published_at", new Date().toISOString())
-    .order("published_at", { ascending: false })
-    .limit(limit);
-  if (category) q = q.eq("category", category);
-  const { data } = await q;
-  return (data ?? []) as ArticleCard[];
-}
-
-export const getArticle = cache(async (category: string, slug: string) => {
-  const supabase = await createClient();
-  const { data } = await supabase
-    .from("articles")
-    .select(`${CARD}, body, tags, status, seo_title, seo_description, views`)
-    .eq("category", category)
-    .eq("slug", slug)
-    .maybeSingle();
-  return (data as Article) ?? null;
+// Læser alle artikelfiler én gang pr. forespørgsel/bygning
+const allArticles = cache((): Article[] => {
+  if (!fs.existsSync(DIR)) return [];
+  const out: Article[] = [];
+  for (const cat of fs.readdirSync(DIR)) {
+    if (!articleCategory(cat)) continue;
+    const catDir = path.join(DIR, cat);
+    if (!fs.statSync(catDir).isDirectory()) continue;
+    for (const file of fs.readdirSync(catDir)) {
+      if (!file.endsWith(".md")) continue;
+      const slug = file.replace(/\.md$/, "");
+      const { data, content } = matter(fs.readFileSync(path.join(catDir, file), "utf8"));
+      const words = content.trim().split(/\s+/).filter(Boolean).length;
+      const published = iso(data.published_at);
+      out.push({
+        id: `${cat}/${slug}`,
+        slug,
+        category: cat,
+        title: str(data.title) ?? slug,
+        teaser: str(data.teaser),
+        cover: str(data.cover),
+        cover_alt: str(data.cover_alt),
+        is_pillar: data.is_pillar === true,
+        reading_minutes: Math.max(1, Math.round(words / 200)),
+        published_at: published,
+        updated_at: iso(data.updated_at) ?? published ?? new Date(0).toISOString(),
+        body: content,
+        tags: Array.isArray(data.tags) ? data.tags.map(String) : [],
+        draft: data.draft === true,
+        focus_keyword: str(data.focus_keyword),
+        seo_title: str(data.seo_title),
+        seo_description: str(data.seo_description),
+      });
+    }
+  }
+  return out.sort((a, b) => (b.published_at ?? "").localeCompare(a.published_at ?? ""));
 });
 
-// PostgREST-liste til .or(): {"a","b c"} med citationstegn escaped
-const pgList = (xs: string[]) => `{${xs.map((x) => `"${x.replace(/["\\]/g, "\\$&")}"`).join(",")}}`;
+// Udgivet og ikke planlagt til senere
+export function isLive(a: { draft?: boolean; published_at: string | null }) {
+  return !a.draft && !!a.published_at && new Date(a.published_at).getTime() <= Date.now();
+}
 
-// "Læs også": samme kategori først, men også artikler fra andre kategorier med samme tags. Pillar-guider vises ikke her.
+const toCard = ({ body: _b, tags: _t, draft: _d, focus_keyword: _f, seo_title: _s, seo_description: _sd, ...card }: Article): ArticleCard => card;
+
+export async function listArticles({ category, limit = 50 }: { category?: string; limit?: number } = {}) {
+  return allArticles()
+    .filter((a) => isLive(a) && (!category || a.category === category))
+    .slice(0, limit)
+    .map(toCard);
+}
+
+// Kun udgivne artikler. Kladder og planlagte giver null (siden svarer "findes ikke").
+export async function getArticle(category: string, slug: string) {
+  const a = allArticles().find((x) => x.category === category && x.slug === slug);
+  return a && isLive(a) ? a : null;
+}
+
+// Alle artikler, også planlagte (til at bygge siderne på forhånd)
+export function allArticleParams() {
+  return allArticles()
+    .filter((a) => !a.draft)
+    .map((a) => ({ kategori: a.category, slug: a.slug }));
+}
+
+// "Læs også": samme kategori først, derefter fælles tags. Pillar-guider vises ikke her.
 export async function relatedArticles(a: Article, limit = 3) {
-  const supabase = await createClient();
-  const ors = [`category.eq.${a.category}`];
-  if (a.tags.length) ors.push(`tags.ov.${pgList(a.tags)}`);
-  const base = () =>
-    supabase
-      .from("articles")
-      .select(`${CARD}, tags`)
-      .eq("status", "published")
-      .lte("published_at", new Date().toISOString())
-      .neq("id", a.id)
-      .eq("is_pillar", false)
-      .order("published_at", { ascending: false })
-      .limit(60);
-  let { data, error } = await base().or(ors.join(","));
-  // Afviser databasen filteret (fx et tag med mærkelige tegn), vises bare artikler fra samme kategori
-  if (error) ({ data, error } = await base().eq("category", a.category));
-  const rows = (data ?? []) as (ArticleCard & { tags: string[] })[];
-  const score = (x: (typeof rows)[number]) => x.tags.filter((t) => a.tags.includes(t)).length + (x.category === a.category ? 2 : 0);
-  return rows
+  const score = (x: Article) => x.tags.filter((t) => a.tags.includes(t)).length + (x.category === a.category ? 2 : 0);
+  return allArticles()
+    .filter((x) => isLive(x) && x.id !== a.id && !x.is_pillar && score(x) > 0)
     .map((x, i) => ({ x, s: score(x) * 100 - i }))
     .sort((p, q) => q.s - p.s)
     .slice(0, limit)
-    .map(({ x: { tags: _t, ...card } }) => card as ArticleCard);
+    .map(({ x }) => toCard(x));
 }
 
 // Aktuelle priser for de produkter, artiklen bruger ({{pris:...}} i teksten). Fejler hentningen, bruges reserveprisen.
 export async function pricesFor(markdown: string): Promise<PriceRow[]> {
   const handles = priceHandles(markdown);
-  if (!handles.length) return [];
-  const supabase = await createClient();
+  const supabase = publicSupabase();
+  if (!handles.length || !supabase) return [];
   const { data } = await supabase
     .from("affiliate_prices")
     .select("shop, handle, variant, price, compare_at, available")
