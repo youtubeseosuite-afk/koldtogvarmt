@@ -6,7 +6,7 @@ seo_description: "Saunatelt med brændeovn: Smelt Sauna Glöd og Elda sammenlign
 focus_keyword: "saunatelt"
 tags: ["saunatelt", "sauna", "købsguide"]
 is_pillar: false
-published_at: "2026-12-30T07:00:00+01:00"
+published_at: "2026-12-13T17:04:00+01:00"
 cover: "/billeder/saunatelt-glod-vs-elda.webp"
 cover_alt: "Sort saunatelt med skorsten og røg i en have med frost en kold morgen"
 ---

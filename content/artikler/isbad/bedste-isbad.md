@@ -6,7 +6,7 @@ seo_description: "Bedste isbad 2027: fem isbad til hjemmet sammenlignet på type
 focus_keyword: "bedste isbad"
 tags: ["isbad", "købsguide"]
 is_pillar: false
-published_at: "2027-01-03T07:00:00+01:00"
+published_at: "2026-12-13T17:01:00+01:00"
 cover: "/billeder/bedste-isbad.webp"
 cover_alt: "Tre forskellige isbad side om side på en terrasse en vintermorgen"
 ---

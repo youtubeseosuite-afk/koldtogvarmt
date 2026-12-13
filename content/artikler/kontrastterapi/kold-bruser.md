@@ -6,7 +6,7 @@ seo_description: "Kold bruser: den billigste vej til kuldeterapi. Sådan kommer 
 focus_keyword: "kold bruser"
 tags: ["kontrastterapi", "kold bruser", "begynder"]
 is_pillar: false
-published_at: "2027-03-08T07:00:00+01:00"
+published_at: "2026-12-13T17:10:00+01:00"
 cover: "/billeder/kold-bruser.webp"
 cover_alt: "Brusehoved med koldt vand i et lyst badeværelse med fliser"
 ---
@@ -42,7 +42,7 @@ Det afhænger af årstiden og dit vand. Om vinteren er vandet fra hanen typisk k
 
 Det mest kendte studie er hollandsk. Over 3.000 voksne sluttede deres bad med 30, 60 eller 90 sekunder koldt vand hver dag i 30 dage. Sammenlignet med en kontrolgruppe havde de 29 % færre dages sygefravær fra arbejde. Til gengæld var de ikke syge færre dage. Forskerne tolkede det som, at folk havde mere energi til at gå på arbejde, selvom de var lidt syge.
 
-Ud over det er der ikke meget forskning i kolde brusere alene. Det meste forskning i koldt vand handler om isbad. Læs mere i [isbad fordele](/isbad/isbad-fordele).
+Ud over det er der ikke meget forskning i kolde brusere alene. Det meste forskning i koldt vand handler om isbad. Vil du prøve kulden på hele kroppen, så læs [isbad derhjemme](/isbad/isbad-derhjemme).
 
 ## Kold bruser efter sauna
 

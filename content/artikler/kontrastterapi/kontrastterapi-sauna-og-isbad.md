@@ -6,7 +6,7 @@ seo_description: "Guide til kontrastterapi: skift mellem sauna og isbad derhjemm
 focus_keyword: "kontrastterapi"
 tags: ["kontrastterapi", "isbad", "sauna", "begynder"]
 is_pillar: true
-published_at: "2026-12-26T07:00:00+01:00"
+published_at: "2026-12-13T17:09:00+01:00"
 cover: "/billeder/kontrastterapi.webp"
 cover_alt: "Træsauna og isbad side om side ved en sø en tidlig vintermorgen med damp over vandet"
 ---

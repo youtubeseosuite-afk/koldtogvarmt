@@ -6,7 +6,7 @@ seo_description: "Alt om isbad derhjemme: de fire typer isbad, hvor koldt vandet
 focus_keyword: "isbad"
 tags: ["isbad", "kuldeterapi", "begynder"]
 is_pillar: true
-published_at: "2026-12-14T07:00:00+01:00"
+published_at: "2026-12-13T17:00:00+01:00"
 cover: "/billeder/isbad-derhjemme.webp"
 cover_alt: "Isbad i en have en kold vintermorgen med damp over vandet"
 ---

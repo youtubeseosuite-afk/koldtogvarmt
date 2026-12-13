@@ -6,7 +6,7 @@ seo_description: "Guide til udendørs sauna: saunatelt, tønde-sauna og havesaun
 focus_keyword: "udendørs sauna"
 tags: ["sauna", "saunatelt", "kontrastterapi", "begynder"]
 is_pillar: true
-published_at: "2026-12-18T07:00:00+01:00"
+published_at: "2026-12-13T17:03:00+01:00"
 cover: "/billeder/udendoers-sauna.webp"
 cover_alt: "Udendørs sauna i en have om aftenen med lys i vinduet og røg fra skorstenen"
 ---
