@@ -13,6 +13,8 @@ cover_alt: "Vand hældes med en træøse på varme saunasten, så dampen stiger 
 
 Saunagus er den damp, der kommer, når du hælder vand på de varme sten i en sauna. På finsk hedder den löyly, og for mange er det selve hjertet i en saunatur. Dampen får varmen til at føles kraftigere og mere omsluttende. Her får du, hvordan du gør det, hvor meget vand du skal bruge, og hvad du skal passe på.
 
+Priserne bliver opdateret dagligt, men de kan ændre sig, og varer kan blive udsolgt. Tjek altid prisen hos butikken, før du køber.
+
 > [!fakta]
 > **Kort fortalt**
 > - Saunagus er damp fra vand, der hældes på varme saunasten.
