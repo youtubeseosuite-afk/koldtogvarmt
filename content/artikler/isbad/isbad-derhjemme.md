@@ -42,7 +42,9 @@ Ulempen er, at vandet bliver varmere, jo længere det står, især om sommeren. 
 
 ### 2. Isbad som tønde eller kar
 
-En tønde eller et kar i et fastere materiale er mere solidt og holder bedre på kulden. Det ser også pænere ud i haven. Smelt Sauna sælger isbadene Opalsøen fra {{pris:smeltsauna.dk/opalsoen-isbad|3499}} og Hammersøen fra {{pris:smeltsauna.dk/hammersoen-isbad|5499}}.
+En tønde eller et kar i træ eller plast er mere solidt end et oppusteligt isbad og holder bedre på kulden. Det ser også pænere ud i haven, men koster mere og kan ikke pakkes væk.
+
+Mellem de to findes større oppustelige isbade i andre former. Smelt Sauna har Opalsøen, som er et oppusteligt isbad formet som en spand, til {{pris:smeltsauna.dk/opalsoen-isbad|3499}}, og Hammersøen, som er aflangt, så du kan strække benene, til {{pris:smeltsauna.dk/hammersoen-isbad|5499}}.
 
 [Se Opalsøen hos Smelt Sauna](https://www.partner-ads.com/dk/klikbanner.php?partnerid=35220&bannerid=114748&htmlurl=https%3A%2F%2Fsmeltsauna.dk%2Fproducts%2Fopalsoen-isbad)
 
@@ -127,8 +129,8 @@ Prisen afhænger mest af, om du vil have en køler eller ej.
 |---|---|---|
 | Oppusteligt isbad | Polax Air Original | {{pris:polax.dk/isbad:Kun isbad|499}} |
 | Oppusteligt isbad, kraftigere | Polax Air Plus | {{pris:polax.dk/plus-isbad:Kun isbad|2299}} |
-| Isbad som kar | Smelt Sauna Opalsøen | {{pris:smeltsauna.dk/opalsoen-isbad|3499}} |
-| Isbad som kar, større | Smelt Sauna Hammersøen | {{pris:smeltsauna.dk/hammersoen-isbad|5499}} |
+| Oppusteligt isbad, spandform | Smelt Sauna Opalsøen | {{pris:smeltsauna.dk/opalsoen-isbad|3499}} |
+| Aflangt isbad | Smelt Sauna Hammersøen | {{pris:smeltsauna.dk/hammersoen-isbad|5499}} |
 | Køler til isbad | Polax Compact Køler | {{pris:polax.dk/koeler-til-isbad|5999}} |
 
 Husk også det løbende forbrug. En køler bruger strøm, og et filter skal skiftes. Uden køler er det især is og vand, der koster.
