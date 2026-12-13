@@ -11,7 +11,7 @@ cover: "/billeder/isbad-pris.webp"
 cover_alt: "Oppusteligt isbad med låg på en terrasse ved siden af en pose isterninger"
 ---
 
-Isbad pris er et af de første spørgsmål, når man overvejer et isbad derhjemme. Svaret spænder vidt: fra under 500 kr. for et enkelt oppusteligt isbad til op mod 10.000 kr., hvis du lægger en køler oveni. Her får du priserne i de forskellige klasser, og hvad det koster at bruge isbadet bagefter.
+Isbad pris er et af de første spørgsmål, når man overvejer et isbad derhjemme. Svaret spænder vidt: fra under 500 kr. for et enkelt oppusteligt isbad op til 10.000 kr., hvis du lægger en køler oveni. Her får du priserne i de forskellige klasser, og hvad det koster at bruge isbadet bagefter.
 
 Priserne bliver opdateret dagligt, men de kan ændre sig, og varer kan blive udsolgt. Tjek altid prisen hos butikken, før du køber.
 
