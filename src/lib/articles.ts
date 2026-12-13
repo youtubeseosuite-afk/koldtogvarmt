@@ -104,6 +104,13 @@ export function allArticleParams() {
     .map((a) => ({ kategori: a.category, slug: a.slug }));
 }
 
+// Artikler, der er gået live i tidsrummet (til IndexNow-cron'en)
+export function articlesPublishedBetween(from: Date, to: Date) {
+  return allArticles()
+    .filter((a) => !a.draft && a.published_at && new Date(a.published_at) > from && new Date(a.published_at) <= to)
+    .map((a) => ({ category: a.category, slug: a.slug }));
+}
+
 // Alle artikler med priskoder, også planlagte (til pris-cron'en, så priserne er klar, når artiklen udgives)
 export function articlesWithPrices() {
   return allArticles()

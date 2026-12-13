@@ -3,6 +3,10 @@
     {
       "path": "/api/cron/priser",
       "schedule": "10 5 * * *"
+    },
+    {
+      "path": "/api/cron/indexnow",
+      "schedule": "20 6 * * *"
     }
   ]
 }
