@@ -44,6 +44,8 @@ Ulempen er, at vandet bliver varmere, jo længere det står, især om sommeren. 
 
 En tønde eller et kar i et fastere materiale er mere solidt og holder bedre på kulden. Det ser også pænere ud i haven. Smelt Sauna sælger isbadene Opalsøen fra {{pris:smeltsauna.dk/opalsoen-isbad|3499}} og Hammersøen fra {{pris:smeltsauna.dk/hammersoen-isbad|5499}}.
 
+[Se Opalsøen hos Smelt Sauna](https://www.partner-ads.com/dk/klikbanner.php?partnerid=35220&bannerid=114748&htmlurl=https%3A%2F%2Fsmeltsauna.dk%2Fproducts%2Fopalsoen-isbad)
+
 ### 3. Isbad med køler
 
 Hvis du vil have koldt vand hele året uden at købe is, skal du have en køler. Den køler vandet ned og holder det på den temperatur, du vælger, og de fleste har også et filter, så vandet holder sig rent længere. Polax' Compact Køler koster {{pris:polax.dk/koeler-til-isbad|5999}}, og den findes også med ekstra filter som Compact Køler Filter+ til {{pris:polax.dk/compact-koler-2|6999}}.
