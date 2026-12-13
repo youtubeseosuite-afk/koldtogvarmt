@@ -28,3 +28,14 @@ draft: false
 - Et affiliate-link alene i et afsnit bliver til en købsknap.
 - Bokse: `> [!fakta]`, `> [!tip]` og `> [!advarsel]`.
 - "## Ofte stillede spørgsmål" med `###`-spørgsmål bliver til FAQ-opmærkning til Google.
+
+## Affiliate-links (Partner-ads)
+
+Link-format: `https://www.partner-ads.com/dk/klikbanner.php?partnerid=35220&bannerid=<banner-id>&htmlurl=<URL-encoded produkt-URL>`
+
+| Butik | Partner-id | Banner-id |
+|---|---|---|
+| Smelt Sauna (smeltsauna.dk) | 35220 | 114748 |
+| Polax (polax.dk) | 35220 | mangler |
+
+Et affiliate-link alene i sit eget afsnit bliver til en købsknap og får automatisk `rel="sponsored nofollow"`.
