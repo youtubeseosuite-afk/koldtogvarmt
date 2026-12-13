@@ -39,7 +39,7 @@ Du skal bruge noget varmt og noget koldt, og de skal helst stå tæt på hinande
 - **Varmt bad eller vildmarksbad:** mildere, men det virker også. Sølund Huse og Royaltubs sælger vildmarksbade.
 
 **Det kolde:**
-- **Isbad:** fra et oppusteligt kar til {{pris:polax.dk/isbad:Kun isbad|499}} til et kar som Smelt Saunas Hammersøen til {{pris:smeltsauna.dk/hammersoen-isbad|5499}}.
+- **Isbad:** fra et oppusteligt kar til {{pris:polax.dk/isbad:Kun isbad|499}} til Smelt Saunas aflange Hammersøen til {{pris:smeltsauna.dk/hammersoen-isbad|5499}}.
 - **Kold bruser:** gratis og en god måde at starte på.
 - **Havet eller en sø:** hvis du bor tæt på, men gå aldrig i alene.
 
@@ -128,7 +128,7 @@ Kort sagt: Kontrastterapi er ikke en mirakelkur. Men det er en god vane for mang
 |---|---|---|
 | Gratis start | Varmt bad eller bruser | Kold bruser |
 | Billig | Saunatæppe, {{pris:polax.dk/infrarodt-saunataeppe-wrap|1999}} | Oppusteligt isbad, {{pris:polax.dk/isbad:Kun isbad|499}} |
-| Mellem | Saunatelt med ovn, {{pris:smeltsauna.dk/glod-bundle|15595}} | Isbad som kar, {{pris:smeltsauna.dk/opalsoen-isbad|3499}} |
+| Mellem | Saunatelt med ovn, {{pris:smeltsauna.dk/glod-bundle|15595}} | Oppusteligt isbad Opalsøen, {{pris:smeltsauna.dk/opalsoen-isbad|3499}} |
 | Hele året | Havesauna | Isbad med køler, {{pris:polax.dk/koeler-til-isbad|5999}} |
 
 Hertil kommer strøm, brænde, vand og vedligehold. En havesauna koster typisk væsentligt mere end et saunatelt.
