@@ -13,6 +13,8 @@ cover_alt: "Saunatelt med røg fra skorstenen i en snedækket have i skumringen"
 
 Et saunatelt om vinteren er noget særligt: frost på græsset, sne på teltet og varmen indenfor. Men kulde, vind og sne gør det sværere at få varmen op og stiller krav til både teltet og ovnen. Her får du de praktiske råd, så du får mest ud af dit saunatelt, når det er koldt.
 
+Priserne bliver opdateret dagligt, men de kan ændre sig, og varer kan blive udsolgt. Tjek altid prisen hos butikken, før du køber.
+
 > [!fakta]
 > **Kort fortalt**
 > - Det tager længere tid at varme et saunatelt op om vinteren.
