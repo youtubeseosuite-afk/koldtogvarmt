@@ -6,9 +6,9 @@ seo_description: "Må man have saunatelt i haven? Regler, naboer og røg, placer
 focus_keyword: "saunatelt i haven"
 tags: ["saunatelt", "sauna", "regler", "sikkerhed"]
 is_pillar: false
-published_at: "2027-02-04T07:00:00+01:00"
+published_at: "2026-12-13T17:05:00+01:00"
 cover: "/billeder/saunatelt-i-haven.webp"
-cover_alt: "Saunatelt med skorsten på en flisebelagt plads i en villahave"
+cover_alt: "Sort saunatelt på en flisebelagt terrasse i en villahave en frostklar eftermiddag"
 ---
 
 Et saunatelt i haven er den hurtigste vej til en rigtig sauna med brændeovn. Men selvom et telt ikke er en bygning, er der stadig ting, du skal tænke på: røg, naboer, afstand, brandsikkerhed og forsikring. Her får du det vigtigste, før du fyrer op første gang.

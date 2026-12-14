@@ -6,7 +6,7 @@ seo_description: "Guide til infrarød sauna derhjemme: saunatæppe, infrarød ka
 focus_keyword: "infrarød sauna"
 tags: ["infrarød", "saunatæppe", "sauna", "begynder"]
 is_pillar: true
-published_at: "2026-12-22T07:00:00+01:00"
+published_at: "2026-12-13T17:06:00+01:00"
 cover: "/billeder/infraroed-sauna-derhjemme.webp"
 cover_alt: "Sort infrarødt saunatæppe lagt ud på en sofa i en lys stue"
 ---

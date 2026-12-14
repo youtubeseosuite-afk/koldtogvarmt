@@ -6,7 +6,7 @@ seo_description: "Hvor koldt skal et isbad være? Isbad temperatur for begyndere
 focus_keyword: "isbad temperatur"
 tags: ["isbad", "temperatur", "begynder"]
 is_pillar: false
-published_at: "2027-01-07T07:00:00+01:00"
+published_at: "2026-12-13T17:02:00+01:00"
 cover: "/billeder/isbad-temperatur-hvor-koldt.webp"
 cover_alt: "Termometer flyder i et isbad med isklumper"
 ---

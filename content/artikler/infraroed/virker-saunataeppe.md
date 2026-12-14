@@ -6,7 +6,7 @@ seo_description: "Virker saunatæppe? Det siger forskningen om infrarød varme, 
 focus_keyword: "virker saunatæppe"
 tags: ["saunatæppe", "infrarød", "forskning"]
 is_pillar: false
-published_at: "2027-02-08T07:00:00+01:00"
+published_at: "2026-12-13T17:08:00+01:00"
 cover: "/billeder/virker-saunataeppe.webp"
 cover_alt: "Infrarødt saunatæppe foldet sammen på en seng med et glas vand ved siden af"
 ---

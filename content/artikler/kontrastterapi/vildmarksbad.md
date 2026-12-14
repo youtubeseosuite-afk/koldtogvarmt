@@ -6,7 +6,7 @@ seo_description: "Vildmarksbad: hvad det er, hvordan det varmes op med brænde, 
 focus_keyword: "vildmarksbad"
 tags: ["vildmarksbad", "kontrastterapi", "have"]
 is_pillar: false
-published_at: "2027-03-12T07:00:00+01:00"
+published_at: "2026-12-13T17:11:00+01:00"
 cover: "/billeder/vildmarksbad.webp"
 cover_alt: "Dampende vildmarksbad i træ med skorsten i en have om aftenen"
 ---

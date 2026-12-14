@@ -6,7 +6,7 @@ seo_description: "Saunatæppe: Polax Heat Wrap og Heat Mokka sammenlignet på ma
 focus_keyword: "saunatæppe"
 tags: ["saunatæppe", "infrarød", "købsguide"]
 is_pillar: false
-published_at: "2027-01-23T07:00:00+01:00"
+published_at: "2026-12-13T17:07:00+01:00"
 cover: "/billeder/saunataeppe-heat-wrap-vs-heat-mokka.webp"
 cover_alt: "To infrarøde saunatæpper i sort og brun ved siden af hinanden på et trægulv"
 ---
