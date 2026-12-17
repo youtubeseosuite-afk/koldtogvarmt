@@ -53,6 +53,8 @@ Der findes vandpleje til isbad, ligesom til spabade. Polax sælger fx Clean Tabs
 
 Polax har også et starterkit med vandbehandling, rengøringsmidler, epsomsalt og svampe til {{pris:polax.dk/starterkit-rengoring|299}}.
 
+[Se starterkittet hos Polax](https://www.partner-ads.com/dk/klikbanner.php?partnerid=35220&bannerid=101567&htmlurl=https%3A%2F%2Fpolax.dk%2Fproducts%2Fstarterkit-rengoring)
+
 ## Sådan rengør du isbadet, når du skifter vand
 
 1. Tøm isbadet helt.

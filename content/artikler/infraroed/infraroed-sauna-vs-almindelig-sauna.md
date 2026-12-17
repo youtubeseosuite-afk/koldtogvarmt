@@ -46,6 +46,8 @@ Priserne bliver opdateret dagligt, men de kan ændre sig, og varer kan blive uds
 
 Den billigste infrarøde løsning er et saunatæppe. Polax Heat Wrap koster {{pris:polax.dk/infrarodt-saunataeppe-wrap|1999}}, og en foldbar sauna som Polax Heat Dry Sauna {{pris:polax.dk/dry-sauna|4499}}. En infrarød kabine koster typisk væsentligt mere.
 
+[Se Heat Wrap hos Polax](https://www.partner-ads.com/dk/klikbanner.php?partnerid=35220&bannerid=101567&htmlurl=https%3A%2F%2Fpolax.dk%2Fproducts%2Finfrarodt-saunataeppe-wrap)
+
 Den billigste vej til en almindelig sauna med brændeovn er et saunatelt. Hos Smelt Sauna koster Glöd med brændeovn {{pris:smeltsauna.dk/glod-bundle|15595}}. En fast havesauna i træ koster typisk langt mere.
 
 [Se saunatelte hos Smelt Sauna](https://www.partner-ads.com/dk/klikbanner.php?partnerid=35220&bannerid=114748&htmlurl=https%3A%2F%2Fsmeltsauna.dk%2Fproducts%2Fglod-bundle)

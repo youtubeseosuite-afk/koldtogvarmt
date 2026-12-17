@@ -50,6 +50,8 @@ Et saunatæppe ligner en stor, tyk sovepose med varmetråde indvendig. Du lægge
 
 Polax har to saunatæpper. Heat Wrap er lavet af slidstærkt Oxford-stof med bomuldsforing og koster {{pris:polax.dk/infrarodt-saunataeppe-wrap|1999}}. Heat Mokka har ifølge Polax temperatur fra 25 til 80 grader og timer fra 5 til 60 minutter, som du styrer med en fjernbetjening, og det koster {{pris:polax.dk/premium-infrarodt-saunataeppe-mokka:Kun saunatæppe|2899}}. Fit & Fun og Aurora Wellness sælger også saunatæpper.
 
+[Se Polax' saunatæpper hos Polax](https://www.partner-ads.com/dk/klikbanner.php?partnerid=35220&bannerid=101567&htmlurl=https%3A%2F%2Fpolax.dk%2Fproducts%2Finfrarodt-saunataeppe-wrap)
+
 ![Infrarødt saunatæppe foldet ud på en træbænk ved siden af en bomuldsdragt og et glas vand](/billeder/infraroed-sauna-taeppe.webp)
 
 ### 2. Infrarød kabine
@@ -61,6 +63,8 @@ Kabinen fylder og koster mere end et tæppe, og den er sværere at flytte. Tjek 
 ### 3. Foldbar sauna
 
 En foldbar sauna er et lille telt eller en kasse af stof, hvor du sidder med hovedet ude eller inde. Den kan foldes sammen og stilles væk. Polax' Heat Dry Sauna er lavet af sort bomuld, har indbygget rødt lys, og ifølge Polax varmer den op til 85 grader på cirka 15 minutter. Den koster {{pris:polax.dk/dry-sauna|4499}}.
+
+[Se Heat Dry Sauna hos Polax](https://www.partner-ads.com/dk/klikbanner.php?partnerid=35220&bannerid=101567&htmlurl=https%3A%2F%2Fpolax.dk%2Fproducts%2Fdry-sauna)
 
 ## Hvor varm skal en infrarød sauna være?
 

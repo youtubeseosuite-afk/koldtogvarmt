@@ -34,9 +34,13 @@ Den billigste vej ind er et simpelt oppusteligt isbad. Restly Isbad koster {{pri
 
 Næste trin er oppustelige isbad med vægge af dropstitch, som er stive, når de er pumpet op. Polax Air Plus koster {{pris:polax.dk/plus-isbad:Kun isbad|2299}}, og det ovale Air Pro med plads til to koster {{pris:polax.dk/isbad-pro:Kun isbad|2899}}. Hos Smelt Sauna koster det spandformede Opalsøen {{pris:smeltsauna.dk/opalsoen-isbad|3499}} og det aflange Hammersøen {{pris:smeltsauna.dk/hammersoen-isbad|5499}}.
 
+[Se Polax Air Plus hos Polax](https://www.partner-ads.com/dk/klikbanner.php?partnerid=35220&bannerid=101567&htmlurl=https%3A%2F%2Fpolax.dk%2Fproducts%2Fplus-isbad)
+
 ### Isbad med køler
 
 Vil du have koldt vand hele året uden at købe is, skal du bruge en køler. Polax Compact Køler koster {{pris:polax.dk/koeler-til-isbad|5999}}, og Compact Køler Filter+ koster {{pris:polax.dk/compact-koler-2|6999}}. Dertil kommer selve isbadet. Polax nævner Air Deluxe, Plus og Pro som de isbad, der passer til deres køler.
+
+[Se Compact Køler hos Polax](https://www.partner-ads.com/dk/klikbanner.php?partnerid=35220&bannerid=101567&htmlurl=https%3A%2F%2Fpolax.dk%2Fproducts%2Fkoeler-til-isbad)
 
 ![Pose med isterninger og en spand ved siden af et isbad på en terrasse](/billeder/isbad-pris-2.webp)
 

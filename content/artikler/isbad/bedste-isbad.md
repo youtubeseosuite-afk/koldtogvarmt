@@ -43,6 +43,8 @@ Diameter, højde og liter: Ikke oplyst. Garanti: Ikke oplyst.
 
 **Mindre godt:** Dyrere end de helt billige oppustelige isbad.
 
+[Se Polax Air Plus hos Polax](https://www.partner-ads.com/dk/klikbanner.php?partnerid=35220&bannerid=101567&htmlurl=https%3A%2F%2Fpolax.dk%2Fproducts%2Fplus-isbad)
+
 ## 2. Polax Air Pro – bedst til to personer
 
 ![Polax Air Pro ovalt isbad til to personer. Foto: Polax](https://cdn.shopify.com/s/files/1/0659/5336/6283/files/ProduktbillederIAirPro.png?v=1791989741&width=800)
@@ -56,6 +58,8 @@ Mål og liter: Ikke oplyst. Låg: Ikke oplyst på produktsiden, men der findes e
 **Godt:** Plads til to, kraftige vægge, og det kan kobles til en køler.
 
 **Mindre godt:** Fylder mere og skal bruge mere vand og is.
+
+[Se Polax Air Pro hos Polax](https://www.partner-ads.com/dk/klikbanner.php?partnerid=35220&bannerid=101567&htmlurl=https%3A%2F%2Fpolax.dk%2Fproducts%2Fisbad-pro)
 
 ## 3. Smelt Sauna Hammersøen – bedst til at strække benene
 
@@ -102,6 +106,8 @@ Mål, liter, materiale og låg: Ikke oplyst.
 **Godt:** Lav pris. Godt til at finde ud af, om isbad er noget for dig.
 
 **Mindre godt:** Polax oplyser meget lidt om det, og det står ikke på Polax' liste over isbad, der passer til deres køler (Air Deluxe, Plus og Pro).
+
+[Se Polax Air Original hos Polax](https://www.partner-ads.com/dk/klikbanner.php?partnerid=35220&bannerid=101567&htmlurl=https%3A%2F%2Fpolax.dk%2Fproducts%2Fisbad)
 
 ## Sammenligning
 

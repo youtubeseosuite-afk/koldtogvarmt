@@ -39,6 +39,8 @@ Temperaturområde, timer, effekt, mål og varmezoner: Ikke oplyst.
 
 **Mindre godt:** Polax oplyser ikke temperatur, timer eller effekt, så det er svært at sammenligne.
 
+[Se Heat Wrap hos Polax](https://www.partner-ads.com/dk/klikbanner.php?partnerid=35220&bannerid=101567&htmlurl=https%3A%2F%2Fpolax.dk%2Fproducts%2Finfrarodt-saunataeppe-wrap)
+
 ## 2. Polax Heat Mokka – det store saunatæppe
 
 ![Polax Heat Mokka infrarødt saunatæppe. Foto: Polax](https://cdn.shopify.com/s/files/1/0659/5336/6283/files/polax-taeppe-packshot-aegte-logo_1_810ef334-30df-4189-8cef-12bc4b087d71.png?v=1791807542&width=800)
@@ -54,6 +56,8 @@ Effekt, mål og varmezoner: Ikke oplyst.
 **Godt:** Klare oplysninger om temperatur og timer, fjernbetjening og et materiale, der er let at tørre af.
 
 **Mindre godt:** Dyrere end Heat Wrap.
+
+[Se Heat Mokka hos Polax](https://www.partner-ads.com/dk/klikbanner.php?partnerid=35220&bannerid=101567&htmlurl=https%3A%2F%2Fpolax.dk%2Fproducts%2Fpremium-infrarodt-saunataeppe-mokka)
 
 ## Heat Wrap og Heat Mokka sammenlignet
 

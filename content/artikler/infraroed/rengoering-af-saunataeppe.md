@@ -53,6 +53,8 @@ Hvordan tæppet skal plejes, afhænger af materialet. Polax' Heat Mokka er iføl
 
 Heat Mokka kan også købes i en pakke med rengøring og et carecover, som er et betræk, der beskytter tæppet indvendig: {{pris:polax.dk/premium-infrarodt-saunataeppe-mokka:Saunatæppe + Rengøring + Carecover|3199}}.
 
+[Se Heat Mokka hos Polax](https://www.partner-ads.com/dk/klikbanner.php?partnerid=35220&bannerid=101567&htmlurl=https%3A%2F%2Fpolax.dk%2Fproducts%2Fpremium-infrarodt-saunataeppe-mokka)
+
 ## Sådan undgår du lugt
 
 - **Brug tøj i tæppet.** Mange anbefaler lange ærmer og bukser i bomuld. Tøjet tager det meste af sveden, og det kan vaskes.

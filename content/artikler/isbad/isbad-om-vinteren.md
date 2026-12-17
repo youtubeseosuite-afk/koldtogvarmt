@@ -44,6 +44,8 @@ Priserne bliver opdateret dagligt, men de kan ændre sig, og varer kan blive uds
 
 Et låg holder sne og blade ude om vinteren og gør det nemmere at holde isen væk. Polax' UV-cover findes til Air Deluxe fra {{pris:polax.dk/premium-uv-cover-til-isbad:Air Deluxe Cover|399}}. Se mere tilbehør i [isbad tilbehør](/isbad/isbad-tilbehoer).
 
+[Se UV-cover hos Polax](https://www.partner-ads.com/dk/klikbanner.php?partnerid=35220&bannerid=101567&htmlurl=https%3A%2F%2Fpolax.dk%2Fproducts%2Fpremium-uv-cover-til-isbad)
+
 ## Sådan holder du varmen før og efter
 
 Om vinteren er det ikke kun vandet, der er koldt. Det er luften også, og vejen fra karret til huset kan føles lang.
