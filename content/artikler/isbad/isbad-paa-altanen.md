@@ -40,6 +40,8 @@ Vand vejer cirka 1 kg pr. liter. Et isbad med 300 liter vand vejer altså omkrin
 
 På en altan er et lille, rundt isbad ofte det bedste valg. Det fylder mindre og kræver mindre vand. Et oppusteligt isbad er også let at tømme og pakke væk. De billigste koster fra {{pris:restly.dk/restly-isbad|479}}, og Polax Air Deluxe koster {{pris:polax.dk/polax-deluxe:Kun isbad|699}}. Se flere i [oppusteligt isbad](/isbad/oppusteligt-isbad) og [bedste isbad](/isbad/bedste-isbad).
 
+[Se Restly Isbad hos Restly](https://www.partner-ads.com/dk/klikbanner.php?partnerid=35220&bannerid=114298&htmlurl=https%3A%2F%2Frestly.dk%2Fproducts%2Frestly-isbad)
+
 Store, ovale isbad til to personer og isbad med køler er tunge og fylder meget. En køler kræver også strøm og plads. Læs mere i [isbad med køler](/isbad/isbad-med-koeler).
 
 ## Sådan fylder og tømmer du det

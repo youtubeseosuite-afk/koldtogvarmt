@@ -97,6 +97,8 @@ Mål, liter og materiale: Ikke oplyst.
 
 **Mindre godt:** Restly oplyser ikke mål eller materiale.
 
+[Se Restly Isbad hos Restly](https://www.partner-ads.com/dk/klikbanner.php?partnerid=35220&bannerid=114298&htmlurl=https%3A%2F%2Frestly.dk%2Fproducts%2Frestly-isbad)
+
 ## Sammenligning
 
 | | Materiale | Låg | Køler mulig | Pris |

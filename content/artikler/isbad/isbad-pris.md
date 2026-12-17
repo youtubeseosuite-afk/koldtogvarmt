@@ -28,6 +28,8 @@ Priserne bliver opdateret dagligt, men de kan ændre sig, og varer kan blive uds
 
 Den billigste vej ind er et simpelt oppusteligt isbad. Restly Isbad koster {{pris:restly.dk/restly-isbad|479}}, Polax Air Original {{pris:polax.dk/isbad:Kun isbad|499}} og Polax Air Deluxe {{pris:polax.dk/polax-deluxe:Kun isbad|699}}. De er gode til at finde ud af, om isbad er noget for dig. Til gengæld oplyser butikkerne ofte meget lidt om mål og materiale. Se dem sammenlignet i [bedste isbad](/isbad/bedste-isbad).
 
+[Se Restly Isbad hos Restly](https://www.partner-ads.com/dk/klikbanner.php?partnerid=35220&bannerid=114298&htmlurl=https%3A%2F%2Frestly.dk%2Fproducts%2Frestly-isbad)
+
 ### Dropstitch og særlige former
 
 Næste trin er oppustelige isbad med vægge af dropstitch, som er stive, når de er pumpet op. Polax Air Plus koster {{pris:polax.dk/plus-isbad:Kun isbad|2299}}, og det ovale Air Pro med plads til to koster {{pris:polax.dk/isbad-pro:Kun isbad|2899}}. Hos Smelt Sauna koster det spandformede Opalsøen {{pris:smeltsauna.dk/opalsoen-isbad|3499}} og det aflange Hammersøen {{pris:smeltsauna.dk/hammersoen-isbad|5499}}.
