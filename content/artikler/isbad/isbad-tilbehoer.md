@@ -39,6 +39,8 @@ Et låg er det vigtigste tilbehør. Det holder blade, insekter og støv ude, og 
 
 **Mindre godt:** Passer kun til bestemte modeller.
 
+[Se UV-cover hos Polax](https://www.partner-ads.com/dk/klikbanner.php?partnerid=35220&bannerid=101567&htmlurl=https%3A%2F%2Fpolax.dk%2Fproducts%2Fpremium-uv-cover-til-isbad)
+
 ## 2. Termometer
 
 Et flydende vandtermometer er billigt og meget nyttigt. Det er svært at gætte vandets temperatur, og om sommeren kan den stige flere grader på en dag. Brug et termometer til pool eller spa, og lad det ligge i vandet. Læs mere om den rigtige [isbad temperatur](/isbad/isbad-temperatur-hvor-koldt).
@@ -48,6 +50,8 @@ Et flydende vandtermometer er billigt og meget nyttigt. Det er svært at gætte 
 **Pris:** Clean Tabs {{pris:polax.dk/vandbehandling-clean-tabs|179}} · Starterkit {{pris:polax.dk/starterkit-rengoring|299}} · Udskiftningsfilter 4-pak {{pris:polax.dk/ptfe-tape-taetningstape-kopi|449}}
 
 Vandpleje holder vandet klart længere. Polax' Clean Tabs er ifølge Polax en mild klorformel til isbad og spabade op til 500 liter, og en æske holder cirka 3 måneder. Polax' starterkit indeholder vandbehandling, rengøringsmidler, epsomsalt og svampe. Har du Compact Køler Filter+, skal filtrene skiftes, og de fås i 4-pak.
+
+[Se Clean Tabs hos Polax](https://www.partner-ads.com/dk/klikbanner.php?partnerid=35220&bannerid=101567&htmlurl=https%3A%2F%2Fpolax.dk%2Fproducts%2Fvandbehandling-clean-tabs)
 
 > [!advarsel]
 > Clean Tabs må ifølge Polax ikke bruges sammen med Compact Køler Filter+. Tjek altid, hvad din køler tåler. Læs mere i [rent vand i isbad](/isbad/rent-vand-i-isbad).
@@ -59,6 +63,8 @@ Vandpleje holder vandet klart længere. Polax' Clean Tabs er ifølge Polax en mi
 **Pris:** {{pris:polax.dk/isterningebakke|199}} for 3 isblokke
 
 Om sommeren bliver vandet hurtigt for varmt uden køler. Store isblokke smelter langsommere end isterninger. Polax sælger genbrugelige isblokke i 3-pak, som ifølge Polax smelter langsomt. Du kan også fryse vand i plastikdunke. Vil du helt slippe for is, så læs om [isbad med køler](/isbad/isbad-med-koeler).
+
+[Se isblokkene hos Polax](https://www.partner-ads.com/dk/klikbanner.php?partnerid=35220&bannerid=101567&htmlurl=https%3A%2F%2Fpolax.dk%2Fproducts%2Fisterningebakke)
 
 ## 5. Badekåbe, håndklæde og sko
 

@@ -52,6 +52,8 @@ Mellem de to findes større oppustelige isbade i andre former. Smelt Sauna har O
 
 Hvis du vil have koldt vand hele året uden at købe is, skal du have en køler. Den køler vandet ned og holder det på den temperatur, du vælger, og de fleste har også et filter, så vandet holder sig rent længere. Polax' Compact Køler koster {{pris:polax.dk/koeler-til-isbad|5999}}, og den findes også med ekstra filter som Compact Køler Filter+ til {{pris:polax.dk/compact-koler-2|6999}}.
 
+[Se Compact Køler hos Polax](https://www.partner-ads.com/dk/klikbanner.php?partnerid=35220&bannerid=101567&htmlurl=https%3A%2F%2Fpolax.dk%2Fproducts%2Fkoeler-til-isbad)
+
 En køler er den største investering, men også den, der gør det nemmest at bruge isbadet hver dag.
 
 ### 4. Badekarret eller en kold bruser

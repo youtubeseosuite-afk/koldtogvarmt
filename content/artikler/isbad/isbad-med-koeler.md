@@ -46,6 +46,8 @@ Effekt, strømforbrug, mål og støj: Ikke oplyst.
 
 **Mindre godt:** Polax oplyser ikke strømforbrug eller støj.
 
+[Se Compact Køler hos Polax](https://www.partner-ads.com/dk/klikbanner.php?partnerid=35220&bannerid=101567&htmlurl=https%3A%2F%2Fpolax.dk%2Fproducts%2Fkoeler-til-isbad)
+
 ## Polax Compact Køler Filter+
 
 ![Polax Compact Køler Filter+ til isbad. Foto: Polax](https://cdn.shopify.com/s/files/1/0659/5336/6283/files/Webpackshot_2.png?v=1780653451&width=800)
@@ -62,6 +64,8 @@ Effekt, strømforbrug, mål og støj: Ikke oplyst.
 **Godt:** Bedre rensning, så vandet holder længere.
 
 **Mindre godt:** Dyrere, og filtrene skal skiftes. Et udskiftningsfilter i 4-pak koster {{pris:polax.dk/ptfe-tape-taetningstape-kopi|449}}.
+
+[Se Compact Køler Filter+ hos Polax](https://www.partner-ads.com/dk/klikbanner.php?partnerid=35220&bannerid=101567&htmlurl=https%3A%2F%2Fpolax.dk%2Fproducts%2Fcompact-koler-2)
 
 ## Compact Køler eller Filter+?
 

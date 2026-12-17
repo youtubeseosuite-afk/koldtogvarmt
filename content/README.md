@@ -36,7 +36,7 @@ Link-format: `https://www.partner-ads.com/dk/klikbanner.php?partnerid=35220&bann
 | Butik | Partner-id | Banner-id |
 |---|---|---|
 | Smelt Sauna (smeltsauna.dk) | 35220 | 114748 |
-| Polax (polax.dk) | 35220 | mangler |
+| Polax (polax.dk) | 35220 | 101567 |
 | Restly (restly.dk) | 35220 | 114298 |
 
 Et affiliate-link alene i sit eget afsnit bliver til en købsknap og får automatisk `rel="sponsored nofollow"`.

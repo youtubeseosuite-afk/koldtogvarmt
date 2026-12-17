@@ -41,6 +41,8 @@ Mål og liter: Ikke oplyst.
 
 **Mindre godt:** Koster mere end de billigste.
 
+[Se Polax Air Plus hos Polax](https://www.partner-ads.com/dk/klikbanner.php?partnerid=35220&bannerid=101567&htmlurl=https%3A%2F%2Fpolax.dk%2Fproducts%2Fplus-isbad)
+
 ## 2. Polax Air Pro – bedst til to
 
 ![Polax Air Pro ovalt isbad. Foto: Polax](https://cdn.shopify.com/s/files/1/0659/5336/6283/files/ProduktbillederIAirPro.png?v=1791989741&width=800)
@@ -54,6 +56,8 @@ Mål og liter: Ikke oplyst.
 **Godt:** Plads til to og de tykkeste vægge.
 
 **Mindre godt:** Fylder mest og bruger mest vand.
+
+[Se Polax Air Pro hos Polax](https://www.partner-ads.com/dk/klikbanner.php?partnerid=35220&bannerid=101567&htmlurl=https%3A%2F%2Fpolax.dk%2Fproducts%2Fisbad-pro)
 
 ## 3. Polax Air Deluxe – bedste mellemklasse
 
@@ -69,6 +73,8 @@ Mål og liter: Ikke oplyst.
 
 **Mindre godt:** Ikke dropstitch-vægge som Plus og Pro.
 
+[Se Polax Air Deluxe hos Polax](https://www.partner-ads.com/dk/klikbanner.php?partnerid=35220&bannerid=101567&htmlurl=https%3A%2F%2Fpolax.dk%2Fproducts%2Fpolax-deluxe)
+
 ## 4. Polax Air Original – billigt fra Polax
 
 ![Polax Air Original oppusteligt isbad. Foto: Polax](https://cdn.shopify.com/s/files/1/0659/5336/6283/files/isbad-75cm-front-1-ventil-1215.webp?v=1792078070&width=800)
@@ -82,6 +88,8 @@ Mål, materiale og låg: Ikke oplyst. Det står ikke på Polax' liste over isbad
 **Godt:** Lav pris.
 
 **Mindre godt:** Polax oplyser meget lidt om det.
+
+[Se Polax Air Original hos Polax](https://www.partner-ads.com/dk/klikbanner.php?partnerid=35220&bannerid=101567&htmlurl=https%3A%2F%2Fpolax.dk%2Fproducts%2Fisbad)
 
 ## 5. Restly Isbad – billigst, med låg
 
